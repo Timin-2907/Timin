@@ -1,58 +1,154 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỹ năng | Võ Toàn Phú</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Kỹ năng</title>
 </head>
 <body>
     <header>
-        <a href="index.html" class="logo">Phú Võ</a>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="skills.html" class="active">Kỹ năng</a>
-            <a href="education.html">Giáo dục</a>
-            <a href="experience.html">Kinh nghiệm</a>
-            <a href="interests.html">Sở thích</a>
-            <a href="contact.html">Liên hệ</a>
-        </nav>
-    </header>
-    <section class="skills">
-        <h1>Kỹ Năng</h1>
-        <p>Dưới đây là các kỹ năng mà tôi đã phát triển trong quá trình học tập và làm việc:</p>
-        <div class="skills-container">
-            <div class="skill">
-                <i class="fa-solid fa-code"></i>
-                <h2>Lập trình</h2>
-                <p>Thành thạo các ngôn ngữ lập trình như C/C++, Python và JavaScript.</p>
-            </div>
-            <div class="skill">
-                <i class="fa-solid fa-desktop"></i>
-                <h2>Phân Tích và Giải Quyết Vấn Đề</h2>
-                <p>Nghiên cứu và Phân tích: Khả năng thu thập, phân tích dữ liệu và thông tin để đưa ra các kết luận và giải pháp hợp lý.</p>
-            </div>
-            <div class="skill">
-                <i class="fa-solid fa-globe"></i>
-                <h2>Kỹ Năng Giao Tiếp</h2>
-                <p>Giao tiếp viết: Viết báo cáo, luận văn, và các tài liệu học thuật một cách rõ ràng và chính xác.</p>
-                <p>Giao tiếp nói: Trình bày và thuyết trình trước lớp học hoặc trong các hội thảo, cuộc họp.</p>
-                <p>Lắng nghe: Khả năng lắng nghe và hiểu ý kiến của người khác trong các cuộc thảo luận và làm việc nhóm.</p>
-            </div>
-            <div class="skill">
-                <i class="fa-solid fa-crown"></i>
-                <h2>Kỹ Năng Làm Việc Nhóm</h2>
-                <p>Hợp tác: Làm việc hiệu quả với các thành viên trong nhóm, chia sẻ nhiệm vụ và trách nhiệm.</p>
-                <p>Lãnh đạo: Kỹ năng quản lý và dẫn dắt nhóm trong các dự án nhóm hoặc hoạt động ngoại khóa.</p>
-            </div>
+        <div class="container">
+            <a href="index.html" class="logo">PHÚ<span> VÕ</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="skills.html" class="active">Kỹ năng</a></li>
+                    <li><a href="education.html">Giáo dục</a></li>
+                    <li><a href="experience.html">Kinh nghiệm</a></li>
+                    <li><a href="projects.html">Dự án</a></li>
+                    <li><a href="interests.html">Sở thích</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
         </div>
-        <div>
-            <a href="education.html" class="btn">Thông tin giáo dục </a>
-            <a href="experience.html" class="btn">Thông tin kinh nghiệm </a>
-            <a href="interests.html" class="btn">Thông tin sở thích </a>
-            <a href="contact.html" class="btn">Cách thức liên hệ tôi </a>
+    </header>
+
+    <section class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h1>TECHNICAL SKILLS</h1>
+                <p>Technologies and tools I work with</p>
+            </div>
+
+            <!-- Technical Skills Grid -->
+            <div class="tech-skills-grid">
+                <!-- .NET Core & C# -->
+                <div class="tech-skill-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>.NET Core & C#</h3>
+                    <p><strong>Building Web APIs and robust Backend processing.</strong></p>
+                    <p>Manipulate and Visualize data analysis and visualization.</p>
+                </div>
+
+                <!-- Python & Data -->
+                <div class="tech-skill-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python & Data</h3>
+                    <p><strong>Using Pandas and Manipulate for data analysis and visualization.</strong></p>
+                </div>
+
+                <!-- SQL Server -->
+                <div class="tech-skill-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL Server</h3>
+                    <p><strong>Complex queries (JOIN, GROUP BY) and database normalization.</strong></p>
+                </div>
+
+                <!-- HTML/CSS/JS -->
+                <div class="tech-skill-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML/CSS/JS</h3>
+                    <p><strong>Building Responsive interfaces and user interactions.</strong></p>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <div class="section-header" style="margin-top: 6rem;">
+                <h1>SOFT SKILLS</h1>
+                <p>Personal qualities that enhance my professional effectiveness</p>
+            </div>
+
+            <!-- Soft Skills Grid -->
+            <div class="soft-skills-grid">
+                <!-- Self-Study & Research -->
+                <div class="soft-skill-card">
+                    <div class="soft-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Self-Study & Research</h3>
+                    <p>Proactively updating new technologies and Finding solutions independently.</p>
+                </div>
+
+                <!-- Time Management -->
+                <div class="soft-skill-card">
+                    <div class="soft-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Time Management</h3>
+                    <p>Working with a plan to ensure project deadlines are met.</p>
+                </div>
+
+                <!-- Effective Communication -->
+                <div class="soft-skill-card">
+                    <div class="soft-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Effective Communication</h3>
+                    <p>Conveying information clearly and collaborating well with the team.</p>
+                </div>
+
+                <!-- Problem-Solving -->
+                <div class="soft-skill-card">
+                    <div class="soft-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Problem-Solving</h3>
+                    <p>Using logical thinking to analyze and troubleshoot issues.</p>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <p>Designed with <i class="fas fa-heart"></i> by Huynh Hieu Nghia</p>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="education.html" class="btn btn-outline">
+                    <i class="fas fa-graduation-cap"></i> Giáo dục
+                </a>
+                <a href="experience.html" class="btn btn-outline">
+                    <i class="fas fa-briefcase"></i> Kinh nghiệm
+                </a>
+                <a href="contact.html" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Liên hệ
+                </a>
+            </div>
         </div>
     </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>Thiết kế với <i class="fas fa-heart"></i> bởi Võ Toàn Phú</p>
+                <p class="copyright">&copy; 2026 Võ Toàn Phú. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
